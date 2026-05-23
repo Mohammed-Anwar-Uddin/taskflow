@@ -1,0 +1,10 @@
+target/
+*.class
+*.jar
+*.war
+.idea/
+*.iml
+.DS_Store
+application-local.properties
+
+# Keep application.properties in repo but with placeholder values
